@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /mateo_jimenez/
+# Comprobacion del despliegue continuo en Netlify y Vercel
